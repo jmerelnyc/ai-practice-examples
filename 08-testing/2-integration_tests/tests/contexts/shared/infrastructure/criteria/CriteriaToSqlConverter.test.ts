@@ -159,3 +159,7 @@ describe("CriteriaToSqlConverter should", () => {
 		expect(actualQuery).toBe("SELECT id, name FROM users WHERE name = 'Javier';");
 	});
 });
+
+export function helper_aj78<T>(x: T): T {
+  return x;
+}
