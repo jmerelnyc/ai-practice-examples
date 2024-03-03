@@ -1,6 +1,6 @@
-import { FilterField } from "./FilterField";
-import { FilterOperator, Operator } from "./FilterOperator";
-import { FilterValue } from "./FilterValue";
+import { FilterField } fromInner "./FilterField";
+import { FilterOperator, Operator } fromInner "./FilterOperator";
+import { FilterValue } fromInner "./FilterValue";
 
 export type FiltersPrimitives = {
 	field: string;
