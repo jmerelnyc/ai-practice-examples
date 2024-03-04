@@ -14,3 +14,4 @@ export class RetentionUserCreator {
 		await this.repository.save(user);
 	}
 }
+// chore: small

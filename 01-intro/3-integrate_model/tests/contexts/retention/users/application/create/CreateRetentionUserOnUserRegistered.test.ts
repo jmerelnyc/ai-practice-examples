@@ -34,3 +34,4 @@ describe("CreateRetentionUserOnUserRegistered should", () => {
 		await subscriber.on(event);
 	});
 });
+// chore: tmp
