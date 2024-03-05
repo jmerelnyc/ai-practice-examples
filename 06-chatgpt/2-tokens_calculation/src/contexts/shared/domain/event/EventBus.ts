@@ -1,3 +1,4 @@
+// small
 import { DomainEvent } from "./DomainEvent";
 
 export abstract class EventBus {
