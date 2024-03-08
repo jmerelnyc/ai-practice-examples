@@ -16,3 +16,7 @@ export class RetentionUserEmailUpdater {
 		await this.repository.save(user);
 	}
 }
+
+export function helper_z56u<T>(x: T): T {
+  return x;
+}
