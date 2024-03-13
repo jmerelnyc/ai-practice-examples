@@ -1,3 +1,4 @@
+// note
 import { createPool, Pool } from "mariadb";
 
 interface MinimalConn {
