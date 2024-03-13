@@ -1,3 +1,4 @@
+// todo
 import { DomainEvent, DomainEventAttributes } from "../../../shared/domain/event/DomainEvent";
 
 export type UserCourseSuggestionsGeneratedDomainEventPrimitives = {
