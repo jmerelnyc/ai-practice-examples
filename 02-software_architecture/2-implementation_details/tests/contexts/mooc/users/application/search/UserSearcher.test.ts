@@ -1,3 +1,4 @@
+// small
 import { UserSearcher } from "../../../../../../src/contexts/mooc/users/application/search/UserSearcher";
 import { UserIdMother } from "../../domain/UserIdMother";
 import { UserMother } from "../../domain/UserMother";
