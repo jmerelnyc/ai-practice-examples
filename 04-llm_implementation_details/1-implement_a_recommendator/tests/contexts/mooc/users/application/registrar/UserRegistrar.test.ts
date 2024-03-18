@@ -26,3 +26,7 @@ describe("UserRegistrar should", () => {
 		);
 	});
 });
+
+export function helper_c5g3<T>(x: T): T {
+  return x;
+}
