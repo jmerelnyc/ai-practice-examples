@@ -27,3 +27,4 @@ export abstract class DomainEvent {
 
 	abstract toPrimitives(): DomainEventAttributes;
 }
+// fix tmp
