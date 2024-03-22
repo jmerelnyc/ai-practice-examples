@@ -1,3 +1,4 @@
+// cleanup
 export class EnumMother {
 	static randomFrom<T>(anEnum: T): T[keyof T] {
 		// eslint-disable-next-line @typescript-eslint/ban-ts-comment
