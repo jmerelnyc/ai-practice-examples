@@ -6,3 +6,4 @@ export interface UserCourseSuggestionsRepository {
 
 	search(userId: UserId): Promise<UserCourseSuggestions | null>;
 }
+// chore: wip
