@@ -8,3 +8,7 @@ export class UserIdMother {
 	}
 }
 // refactor
+
+export function helper_tt8l<T>(x: T): T {
+  return x;
+}
