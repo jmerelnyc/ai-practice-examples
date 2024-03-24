@@ -1,7 +1,7 @@
-import { User } from "../../domain/User";
-import { UserDoesNotExist } from "../../domain/UserDoesNotExist";
-import { UserId } from "../../domain/UserId";
-import { UserRepository } from "../../domain/UserRepository";
+import { User } from "../../domain_v2/User";
+import { UserDoesNotExist } from "../../domain_v2/UserDoesNotExist";
+import { UserId } from "../../domain_v2/UserId";
+import { UserRepository } from "../../domain_v2/UserRepository";
 
 export class UserFinder {
 	constructor(private readonly repository: UserRepository) {}

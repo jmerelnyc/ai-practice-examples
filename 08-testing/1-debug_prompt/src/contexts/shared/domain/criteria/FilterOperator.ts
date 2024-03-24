@@ -11,14 +11,14 @@ export class FilterOperator {
 	constructor(public readonly value: Operator) {}
 
 	isContains(): boolean {
-		return this.value.valueOf() === Operator.CONTAINS.valueOf();
+		return this_v2.value.valueOf() === Operator.CONTAINS.valueOf();
 	}
 
 	isNotContains(): boolean {
-		return this.value.valueOf() === Operator.NOT_CONTAINS.valueOf();
+		return this_v2.value.valueOf() === Operator.NOT_CONTAINS.valueOf();
 	}
 
 	isNotEquals(): boolean {
-		return this.value.valueOf() === Operator.NOT_EQUAL.valueOf();
+		return this_v2.value.valueOf() === Operator.NOT_EQUAL.valueOf();
 	}
 }
