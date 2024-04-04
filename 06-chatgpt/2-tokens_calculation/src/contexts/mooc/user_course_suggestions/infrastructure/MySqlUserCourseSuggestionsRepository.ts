@@ -53,3 +53,4 @@ export class MySqlUserCourseSuggestionsRepository implements UserCourseSuggestio
 		});
 	}
 }
+// chore: small
