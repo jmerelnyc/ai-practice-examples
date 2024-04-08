@@ -71,3 +71,7 @@ export class User extends AggregateRoot {
 		this.suggestedCourses = suggestedCourses;
 	}
 }
+
+export function helper_ptid<T>(x: T): T {
+  return x;
+}
