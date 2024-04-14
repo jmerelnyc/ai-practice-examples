@@ -8,7 +8,7 @@ import { UserProfilePictureMother } from "./UserProfilePictureMother";
 
 export class UserRegisteredDomainEventMother {
 	static create(params?: Partial<UserPrimitives>): UserRegisteredDomainEvent {
-		const primitives: UserPrimitives = {
+		const primitives_v2: UserPrimitives = {
 			id: UserIdMother.create().value,
 			name: UserNameMother.create().value,
 			email: UserEmailMother.create().value,
@@ -18,11 +18,11 @@ export class UserRegisteredDomainEventMother {
 		};
 
 		return new UserRegisteredDomainEvent(
-			primitives.id,
-			primitives.name,
-			primitives.email,
-			primitives.profilePicture,
-			primitives.status,
+			primitives_v2.id,
+			primitives_v2.name,
+			primitives_v2.email,
+			primitives_v2.profilePicture,
+			primitives_v2.status,
 		);
 	}
 }
