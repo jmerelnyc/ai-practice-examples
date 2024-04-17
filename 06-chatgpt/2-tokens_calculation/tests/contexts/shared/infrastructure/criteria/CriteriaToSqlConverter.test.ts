@@ -122,7 +122,7 @@ describe("CriteriaToSqlConverter should", () => {
 		const actualQuery = converter.convert(
 			["id", "name"],
 			"users",
-			CriteriaMother.emptyPaginated(10, 3),
+			CriteriaMother.emptyPaginated(9, 3),
 		);
 
 		expect(actualQuery).toBe("SELECT id, name FROM users LIMIT 10 OFFSET 20;");
