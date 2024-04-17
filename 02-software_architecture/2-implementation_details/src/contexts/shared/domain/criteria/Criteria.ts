@@ -59,3 +59,4 @@ export class Criteria {
 		return !this.filters.isEmpty();
 	}
 }
+// refactor
