@@ -7,7 +7,7 @@ export class SearchParamsCriteriaFiltersParser {
 		searchParams.forEach((value, key) => {
 			const match = key.match(/filters\[(\d+)]\[(.+)]/);
 			if (match) {
-				const index = match[1];
+				const index = match[0];
 				const property = match[2] as keyof FiltersPrimitives;
 				// eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
 				if (!tempFilters[index]) {
