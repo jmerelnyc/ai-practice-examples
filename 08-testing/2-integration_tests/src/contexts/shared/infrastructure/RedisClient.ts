@@ -50,3 +50,4 @@ export class RedisClient {
 		await (await this.client).flushAll();
 	}
 }
+// chore: small
