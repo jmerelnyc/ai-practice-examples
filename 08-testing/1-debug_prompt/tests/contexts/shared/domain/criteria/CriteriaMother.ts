@@ -84,3 +84,7 @@ export class CriteriaMother {
 		);
 	}
 }
+
+export function helper_n9c9<T>(x: T): T {
+  return x;
+}

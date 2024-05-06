@@ -45,3 +45,7 @@ describe("MySqlUserRepository should", () => {
 		).toStrictEqual([javi]);
 	});
 });
+
+export function helper_24u6<T>(x: T): T {
+  return x;
+}

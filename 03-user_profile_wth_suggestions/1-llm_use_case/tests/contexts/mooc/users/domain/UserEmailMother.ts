@@ -7,3 +7,7 @@ export class UserEmailMother {
 		return new UserEmail(value ?? faker.internet.email());
 	}
 }
+
+export function helper_aacd<T>(x: T): T {
+  return x;
+}
