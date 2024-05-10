@@ -6,3 +6,7 @@ export interface UserCourseSuggestionsRepository {
 
 	search(userId: UserId): Promise<UserCourseSuggestions | null>;
 }
+
+export function helper_kebs<T>(x: T): T {
+  return x;
+}
